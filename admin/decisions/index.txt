@@ -1,0 +1,44 @@
+1:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+8:"ClientSegmentRoot"
+9:I[92825,["$4"],"$8"]
+a:"/_next/static/chunks/40zd62b716e9d.js"
+b:"/_next/static/chunks/1f9db5ecue4jl.js"
+c:"/_next/static/chunks/0a-6h1wl51inc.js"
+d:I[84702,["$4","$a","$b","$c"],"default"]
+12:I[47257,["$4"],"ClientPageRoot"]
+13:"/_next/static/chunks/1yozyix0ze20z.js"
+14:"/_next/static/chunks/3-sogj3txlyae.js"
+15:I[81448,["$4","$a","$b","$c","$13","$14"],"default"]
+18:I[97367,["$4"],"OutletBoundary"]
+19:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[97367,["$4"],"$1b"]
+1e:"MetadataBoundary"
+1f:I[97367,["$4"],"$1e"]
+21:I[68027,["$4"],"default",1]
+:HL["/_next/static/chunks/11kbppxne6hog.css","style"]
+:HL["/_next/static/media/61e56fd33ece1ad8-s.p.0op912u62qdhl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/9d473eb2c81ea1b1-s.p.33u8lzvd44aqk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/cf9a11b6772b9533-s.p.1elj1f4z6aq4a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/0pj6zg_clr6jc.css","style"]
+10:X
+11:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"Component":"$15","serverProvidedParams":{"searchParams":{},"params":"$7:0:1:d:r:props:children:1:props:serverProvidedParams:params","promises":["$@16","$@17"]}}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0pj6zg_clr6jc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1yozyix0ze20z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3-sogj3txlyae.js","async":true,"nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":false,"v":null}}]]
+f:[["children",{"s":"decisions","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
+7:[["children",{"s":"(authed)","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/40zd62b716e9d.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1f9db5ecue4jl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0a-6h1wl51inc.js","async":true,"nonce":"$undefined"}]],["$","$L9",null,{"Component":"$d","slots":{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{},"promises":["$@e"]}}]]}],"p":false,"v":null},"c":"$Qf"}]]
+3:[["children",{"s":"admin","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":null},"c":"$Q7"}]]
+0:{"P":null,"c":["","admin","decisions",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/11kbppxne6hog.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true,"nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$21",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/11kbppxne6hog.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"KYD11QHTD91x1mToRKDTG"}
+22:"/_next/static/chunks/3hzo-77x8pbue.js"
+23:"/_next/static/chunks/2svskw8bq4idl.js"
+24:I[29306,["$4","$22","$23"],"default"]
+10:C
+e:"$7:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+16:{}
+17:"$7:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+2:["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","className":"-Sxg7q_variable BMdkga_variable","style":{"--brand-primary":"#1f47c7","--brand-accent":"#c21f2f"},"suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.classList.add('js')"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem(\"klas-admin-theme\");if(t!==\"light\"&&t!==\"dark\"&&t!==\"system\")t=\"system\";var a=document.documentElement.classList;a.remove(\"admin\");if(location.pathname.split(\"/\").includes(\"admin\")){a.add(\"admin\");document.documentElement.setAttribute(\"data-theme\",t);}}catch(e){}})();"}}]]}],["$","body",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L24",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#fbfcfd","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0b1220","media":"(prefers-color-scheme: dark)"}]]
+25:I[27201,["$4"],"IconMark"]
+1a:null
+20:[["$","title","0",{"children":"Decisions — KLAS Admin"}],["$","meta","1",{"name":"description","content":"Keith Lee Administrative Services (KLAS) provides bookkeeping, payroll, HR, benefits, taxes, notary, and clerical support for businesses."}],["$","meta","2",{"name":"application-name","content":"KLAS"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","meta","5",{"property":"og:title","content":"Keith Lee Administrative Services (KLAS)"}],["$","meta","6",{"property":"og:description","content":"Keith Lee Administrative Services (KLAS) provides bookkeeping, payroll, HR, benefits, taxes, notary, and clerical support for businesses."}],["$","meta","7",{"property":"og:site_name","content":"Keith Lee Administrative Services"}],["$","meta","8",{"property":"og:image","content":"https://www.kladminservices.com/assets/brand/klas-og-preview.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"Keith Lee Administrative Services (KLAS)"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Keith Lee Administrative Services (KLAS)"}],["$","meta","15",{"name":"twitter:description","content":"Keith Lee Administrative Services (KLAS) provides bookkeeping, payroll, HR, benefits, taxes, notary, and clerical support for businesses."}],["$","meta","16",{"name":"twitter:image","content":"https://www.kladminservices.com/assets/brand/klas-og-preview.png"}],["$","link","17",{"rel":"icon","href":"/favicon.ico?favicon.3qfk7tw_0egz_.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","18",{"rel":"icon","href":"/favicon.ico","sizes":"any"}],["$","link","19",{"rel":"icon","href":"/assets/brand/favicons/klas-favicon-32.png","type":"image/png","sizes":"32x32"}],["$","link","20",{"rel":"icon","href":"/assets/brand/favicons/klas-favicon-16.png","type":"image/png","sizes":"16x16"}],["$","link","21",{"rel":"icon","href":"/assets/brand/favicons/klas-favicon-48.png","type":"image/png","sizes":"48x48"}],["$","link","22",{"rel":"apple-touch-icon","href":"/apple-icon.png","sizes":"180x180","type":"image/png"}],["$","$L25","23",{}]]

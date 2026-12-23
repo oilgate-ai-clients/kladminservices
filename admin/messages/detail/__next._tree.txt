@@ -1,0 +1,10 @@
+:HL["/_next/static/chunks/11kbppxne6hog.css","style"]
+:HL["/_next/static/media/61e56fd33ece1ad8-s.p.0op912u62qdhl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/9d473eb2c81ea1b1-s.p.33u8lzvd44aqk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/cf9a11b6772b9533-s.p.1elj1f4z6aq4a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":"detail","h":96,"c":"$Q5"}]]
+3:[["children",{"s":"messages","h":96,"c":"$Q4"}]]
+2:[["children",{"s":"(authed)","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"admin","h":96,"c":"$Q2"}]]
+0:{"b":"KYD11QHTD91x1mToRKDTG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
