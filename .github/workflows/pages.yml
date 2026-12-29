@@ -33,6 +33,28 @@ jobs:
           mkdir site
           tar -xzf site.tar.gz --directory site
           test -f site/index.html
+      - name: Check static export for internal data leaks
+        run: |
+          set +e
+          matches=$(grep -rliE \
+            --include='*.js' \
+            --include='*.mjs' \
+            --include='*.cjs' \
+            --include='*.html' \
+            --include='*.txt' \
+            --include='*.json' \
+            "@gmail\.com|ogaiclients|oilgaterealty|spaceship|ronald keith lee varner|ron varner|ron's voice" \
+            site)
+          grep_status=$?
+          set -e
+          if [ "$grep_status" -eq 0 ]; then
+            echo "::error::Static export contains forbidden internal strings in the following files:"
+            echo "$matches"
+            exit 1
+          elif [ "$grep_status" -ne 1 ]; then
+            echo "::error::Static export leakage check failed with grep exit code $grep_status"
+            exit "$grep_status"
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
