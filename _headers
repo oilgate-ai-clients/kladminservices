@@ -1,3 +1,7 @@
+# Cloudflare Pages baseline security headers for KLAS website
 /*
-  Content-Security-Policy: frame-ancestors 'self' https://oilgateai.com
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
   X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://js.stripe.com https://hooks.stripe.com https://checkout.stripe.com https://m.stripe.network https://challenges.cloudflare.com https://static.cloudflareinsights.com https://oilgateai.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.stripe.com https://zxiemqgkmbzcmrobrzkt.supabase.co https://oilgateai.com https://www.kladminservices.com; font-src 'self' data:; frame-src 'self' https://js.stripe.com https://hooks.stripe.com https://checkout.stripe.com https://m.stripe.network https://challenges.cloudflare.com; connect-src 'self' https://zxiemqgkmbzcmrobrzkt.supabase.co https://qapbcjvcslablonfpuyd.supabase.co https://api.stripe.com https://js.stripe.com https://hooks.stripe.com https://checkout.stripe.com https://m.stripe.network https://challenges.cloudflare.com https://cloudflareinsights.com https://oilgateai.com; base-uri 'self'; form-action 'self' https://checkout.stripe.com https://buy.stripe.com; object-src 'none'; frame-ancestors 'self' https://oilgateai.com
